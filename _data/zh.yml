@@ -1,0 +1,149 @@
+name: 彭文冠 Lauren Peng
+role: 系統開發專案管理、數據分析與 AI 應用
+switch: English
+skip: 跳至主要內容
+new_tab: 在新分頁開啟
+nav: { home: 首頁, about: 關於我, projects: 專案, blog: 部落格, contact: 聯絡 }
+home:
+  title: 把人工流程，<br>變成大家用得上的系統。
+  intro: 我是彭文冠（Lauren），做系統開發專案管理，也做數據分析。曾在緯穎科技負責 AI 伺服器研發端的系統，也曾在 Uber Eats 負責生鮮雜貨營運。
+  open: 正在尋找新的工作機會
+  cta: 與我聯絡
+  cta2: 看看我的專案
+  chart_title: 積壓 issue 的前後對照
+  chart_text: 在緯穎，我建置了 Power BI 儀表板，讓主管聚焦在急迫的案件。積壓的 issue 由約 300 張降至 50 張以下。
+  chart_alt: 約 300 個方格，每格代表一張積壓的 issue，其中不到 50 格以亮色標示，代表仍未結案。
+  chart_open: 未結案
+  chart_closed: 已清除
+  chart_link: 了解做法
+  exp_link: 學歷與技能
+  work: 精選專案
+  work_link: 所有專案
+  blog: 部落格文章
+  blog_link: 所有文章
+contact_band:
+  title: 正在找這樣的人嗎？
+  text: 歡迎告訴我團隊的狀況與想解決的問題，我很樂意詳細說明這些專案。
+about:
+  title: Hi, I'm Lauren！
+  description: 彭文冠的背景、工作經歷、學歷與技能。
+  intro: 我曾任職於緯穎科技，擔任系統開發專案管理資深工程師，負責研發系統的軟體開發專案管理；更早之前在 Uber Eats 擔任營運專員，負責平台數據分析與營運執行。
+  story:
+    - title: 勇於嘗試，持續拓展職涯可能性
+      text: 為了探索不同的可能性，我從 B2C 軟體服務平台的系統營運，轉往 B2B 科技硬體製造業的內部系統開發。近四年來，我隨著個人目標與組織需求轉變，接觸過美編設計、數據分析、供應商管理、報表工具、流程自動化到軟體開發等工作。
+    - title: 兼具邏輯分析與協調溝通能力
+      text: 根據 Insights Discovery 企業測評，我在團隊中通常是觀察型協調者。在 Uber Eats，我每週整理約 30,000 筆訂單，拆解客訴原因並提出改善建議，將客訴率降低 20bps；在緯穎，我以 Power BI 儀表板協助主管聚焦急迫案件，把積壓 issue 由約 300 張降到 50 張以下。我也定期以英語與國外團隊開會。
+    - title: 專案管理與初階人員管理經驗
+      text: 我熟悉專案從規劃、執行到成效匯報的完整流程。在緯穎，我主導跨部門長期專案，其中研發流程系統化已獲全公司 8 個主要研發部門採用；在 Uber Eats，我曾帶領兩位長期實習生，也主導供應商財務流程移轉，每月為團隊節省 90% 的工作時間。
+    - title: 未來方向
+      text: 這兩段經歷讓我同時具備平台營運與企業內部系統開發的視角。接下來，我希望將軟體或系統開發專案管理的經驗，帶到其他產業，在不同領域持續成長。
+  experience: 工作經歷
+  education: 學歷
+  skills: 技能
+  jobs:
+    - role: 系統開發專案管理 資深工程師
+      org: Wiwynn 緯穎科技，Digital System Dept
+      dates: 2024.11 – 2026.09
+      text: 緯穎是全球 AI 伺服器製造商，客戶包含 Meta、Microsoft、Amazon。我負責研發 Design Issue 與品質相關專案，擔任軟體開發 PM 及資料分析。
+    - role: 營運專員
+      org: Uber Eats，Grocery & Retail
+      dates: 2022.11 – 2024.07
+      text: 負責 Uber 自營超市「優市」（全台 12 家門店）的商品檔期、訂單與客訴分析、供應商財務，並完成兩次系統轉換。
+  schools:
+    - name: 國立陽明交通大學
+      text: 科技管理研究所，GPA 4.19/4.3
+      dates: 2020 – 2022
+    - name: 國立政治大學
+      text: 政治學系，輔系經濟學系，GPA 3.7/4.3
+      dates: 2015 – 2019
+  skill_list: [Power BI, Power Automate, Python, SQL, Excel, Azure DevOps, Claude Code, TOEIC 875]
+projects:
+  title: 專案
+  intro: 我在緯穎與 Uber Eats 做過的系統、分析與流程改善，以及學生時期的研究。
+  description: 彭文冠的專案：AI 故障排除、儀表板、流程自動化、營運與研究。
+  groups:
+    - name: 緯穎科技
+      note: AI 伺服器製造商，2024 – 2026
+      items:
+        - id: troubleshooting
+          featured: true
+          figure: 2–3 天以上
+          label: 每個已收錄 Bug 省下的來回確認時間
+          title: AI 故障排除系統
+          text: 整合工廠產線、總部研發部門與客戶端的 Bug 自動開單系統，並以累積約 5,000 筆的資料作為 AI 訓練基礎，建置 Trouble Shooting Guide。已收錄的 Bug 可在第一線即時處理完畢，不必再與總部來回確認。
+        - id: dashboards
+          featured: true
+          figure: 300 → 50 以下
+          label: 積壓 issue 減少逾 80%
+          title: Power BI 管理儀表板
+          text: 定時同步外部追蹤平台資料並整合內部數據，為各部門客製報表，涵蓋 issue 趨勢、debug 效率與階段管理指標，讓主管優先處理急迫案件。
+          tools: Power BI
+        - id: rd-process
+          figure: 8 個部門
+          label: 全公司主要研發部門皆使用
+          title: 研發流程系統化
+          text: 研發文件撰寫、各驗證階段 Checklist 與料號申請原本都靠人工，我以客製化系統取代。過去曾因 Checklist 未確實確認導致產品問題，上線後此類問題未再發生。
+        - id: triage
+          figure: 14 天
+          label: 最短處理期限，過去常超過 3 個月未解
+          title: 客戶 issue 自動分流
+          text: 在 VM 上執行的流程結合客戶資料庫與內部數據，自動整理、分類 issue 並發送提醒信，再依影響程度訂定處理期限。
+          tools: Power Automate、Python
+    - name: Uber Eats
+      note: Grocery & Retail，2022 – 2024
+      items:
+        - id: supplier-finance
+          featured: true
+          figure: 90%
+          label: 每月節省的團隊工作時間
+          title: 供應商財務流程移轉
+          text: 每月核對 100 家供應商的財務事項（年交易額約 10 億新台幣），並主導移轉至新流程，與審計團隊確認無審計風險。
+          tools: Python、Google Sheets
+        - id: complaints
+          link: https://docs.google.com/presentation/d/1NGF5wtJI6J-FFiHUElpOn6JlmNni15Rx-ICNaFS8pAU/edit?usp=sharing
+          link_text: App 商品頁改善前後對照
+          figure: 20 bps
+          label: 客訴率降幅
+          title: 訂單品質與客訴改善
+          text: 每週整理約 30,000 筆訂單，拆解客訴原因，並向採購與門店提出改善建議。獲 2023 Uber Eats 商家合作夥伴「最佳品質獎」。
+          tools: SQL、Google Sheets
+        - id: veggie-bag
+          link: https://www.uber.com/tw/zh-tw/newsroom/package/
+          link_text: Uber 官方新聞稿
+          figure: 約 2,000 個
+          label: 循環外送袋售出數量
+          title: 永續專案「蔬福袋」
+          text: 與循環外送袋廠商配客嘉合作，爭取促銷進價與廣告訂單，並與採購協調蔬果的促銷品項與深度，後續也合作了多個檔期。
+    - name: 研究與競賽
+      note: 2021 – 2022
+      items:
+        - id: thesis
+          link: https://thesis.lib.nycu.edu.tw/handle/20.500.14371/80523
+          link_text: 陽明交大論文典藏頁面
+          figure: 144 組結果
+          label: 加權分析 10 種防疫政策
+          title: 哪些防疫政策有效？
+          text: 碩士論文以 3 種深度學習模型，對 10 種防疫政策進行特徵重要性分析，涵蓋 4 國、4 項目標與 3 種時間間隔，找出最有效與最無效的政策。
+        - id: hydropower
+          link: https://drive.google.com/file/d/1kGRAZEzaKQAzJKZADP9RmzfkxV0mzqMf/view?usp=sharing
+          link_text: 完整企劃書（PDF）
+          figure: 84 GWh
+          label: 預期年發電量
+          title: 桃園小水力發電方案
+          text: 為桃園市政府提出系列方案：雨水下水道發電、工廠儲能與餘氫備援、山區農村川流式裝置。獲 2021 奇異 GE 卓越創新獎學生組第二名。
+blog:
+  title: 部落格
+  intro: 記錄我正在做的東西，和正在學的事。
+  description: 彭文冠關於系統、數據與 AI 的筆記。
+  other: 英文文章
+  empty: 目前還沒有文章。
+  back: 所有文章
+  date: "%Y 年 %-m 月 %-d 日"
+contact:
+  title: 與我聯絡
+  description: 透過 Email 或 LinkedIn 與彭文冠聯絡。
+  intro: 無論是工作機會，或想進一步了解我的專案，都歡迎透過 Email 或 LinkedIn 與我聯絡。
+  copy: 複製信箱
+  copied: 已複製
+  profile: 查看我的個人檔案
+missing: { title: 找不到這個頁面, text: 連結可能已失效或輸入錯誤。, link: 回到首頁 }

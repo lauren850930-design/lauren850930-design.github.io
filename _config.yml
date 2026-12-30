@@ -1,0 +1,17 @@
+# Site-wide settings. Restart the preview after changing this file.
+title: Lauren Peng
+email: lauren850930@gmail.com
+linkedin: https://www.linkedin.com/in/wen-kuan-peng-a69610159
+timezone: Asia/Taipei
+future: true            # posts appear even if dated later than today
+permalink: /blog/:title/
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+author:
+  name: Lauren Peng
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post, lang: en, section: blog }
+exclude: [README.md, post-template.md]

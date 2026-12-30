@@ -1,0 +1,37 @@
+{%- assign t = site.data[page.lang] -%}
+{%- if page.lang == 'zh' %}{% assign p = '/zh' %}{% assign other = 'en' %}{% assign alt = page.alt | default: '/blog/' %}{% else %}{% assign p = '' %}{% assign other = 'zh' %}{% assign alt = page.alt | default: '/zh/blog/' %}{% endif -%}
+{%- if page.layout == 'post' %}{% assign heading = page.title %}{% assign desc = page.description | default: page.excerpt | strip_html | strip_newlines | truncate: 160 %}{% elsif page.section and page.section != 'home' %}{% assign heading = t.nav[page.section] %}{% assign desc = t[page.section].description %}{% else %}{% assign heading = '' %}{% assign desc = t.home.intro %}{% endif -%}
+<!doctype html>
+<html lang="{% if page.lang == 'zh' %}zh-Hant{% else %}en{% endif %}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if heading != '' %}{{ heading | escape }} | {% endif %}{{ t.name }}</title>
+<meta name="description" content="{{ desc | escape }}">
+<meta property="og:title" content="{% if heading != '' %}{{ heading | escape }}{% else %}{{ t.name }}{% endif %}">
+<meta property="og:description" content="{{ desc | escape }}">
+<meta property="og:image" content="{{ '/assets/lauren-peng.jpg' | absolute_url }}">
+{% if page.alt %}<link rel="alternate" hreflang="{% if other == 'zh' %}zh-Hant{% else %}en{% endif %}" href="{{ page.alt | absolute_url }}">{% endif %}
+{% if site.posts.size > 0 %}<link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">{% elsif page.section == 'blog' %}<meta name="robots" content="noindex">{% endif %}
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/icon.svg' | relative_url }}">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<a class="skip" href="#main">{{ t.skip }}</a>
+<header class="top">
+<a class="brand" href="{{ p | append: '/' | relative_url }}">{{ t.name }}</a>
+<nav>
+{% assign keys = 'about,projects,blog,contact' | split: ',' %}{% for k in keys %}{% if k == 'blog' and site.posts.size == 0 %}{% continue %}{% endif %}<a href="{{ p | append: '/' | append: k | append: '/' | relative_url }}"{% if page.section == k %} aria-current="page"{% endif %}>{{ t.nav[k] }}</a>
+{% endfor %}<a class="lang" lang="{% if other == 'zh' %}zh-Hant{% else %}en{% endif %}" href="{{ alt | relative_url }}">{{ t.switch }}</a>
+</nav>
+</header>
+<main id="main">
+{{ content }}
+</main>
+<footer class="foot">
+<p>© {{ t.name }}</p>
+</footer>
+</body>
+</html>

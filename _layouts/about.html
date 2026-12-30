@@ -1,0 +1,13 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- if page.lang == "zh" %}{% assign p = "/zh" %}{% assign other = "en" %}{% else %}{% assign p = "" %}{% assign other = "zh" %}{% endif -%}
+<section class="band page-head about-head"><div><h1>{{ t.about.title }}</h1><p class="lead">{{ t.about.intro }}</p></div>
+<img src="{{ '/assets/lauren-peng.jpg' | relative_url }}" width="756" height="911" alt="{{ t.name }}"></section>
+<section class="band ruled story">{% for s in t.about.story %}<article><h2>{{ s.title }}</h2><p>{{ s.text }}</p></article>{% endfor %}</section>
+<section class="band deep"><h2>{{ t.about.experience }}</h2>
+{% for j in t.about.jobs %}<article class="line"><p>{{ j.dates }}</p><div><h3>{{ j.role }}</h3><p class="org">{{ j.org }}</p><p>{{ j.text }}</p></div></article>{% endfor %}</section>
+<section class="band"><h2>{{ t.about.education }}</h2>
+{% for s in t.about.schools %}<article class="line"><p>{{ s.dates }}</p><div><h3>{{ s.name }}</h3><p>{{ s.text }}</p></div></article>{% endfor %}
+<h2 class="gap">{{ t.about.skills }}</h2><ul class="skills">{% for s in t.about.skill_list %}<li>{{ s }}</li>{% endfor %}</ul></section>
+{% include cta.html %}

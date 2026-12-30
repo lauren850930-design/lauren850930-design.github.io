@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- if page.lang == "zh" %}{% assign p = "/zh" %}{% assign other = "en" %}{% else %}{% assign p = "" %}{% assign other = "zh" %}{% endif -%}
+<section class="band page-head"><h1>{{ t.projects.title }}</h1><p class="lead">{{ t.projects.intro }}</p></section>
+{% for g in t.projects.groups %}<section class="band{% cycle ' deep', '', ' ruled' %}"><div class="row-head"><h2>{{ g.name }}</h2><p>{{ g.note }}</p></div>
+{% for i in g.items %}<article class="project" id="{{ i.id }}"><div><p class="figure">{{ i.figure }}</p><p class="label">{{ i.label }}</p></div><div><h3>{{ i.title }}</h3><p>{{ i.text }}</p>{% if i.link %}<p class="ref"><a href="{{ i.link | escape }}" target="_blank" rel="noopener">{{ i.link_text }}<span aria-hidden="true"> ↗</span><span class="sr"> ({{ t.new_tab }})</span></a></p>{% endif %}{% if i.tools %}<p class="tools">{{ i.tools }}</p>{% endif %}</div></article>
+{% endfor %}</section>
+{% endfor %}{% include cta.html %}

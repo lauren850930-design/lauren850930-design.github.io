@@ -1,0 +1,149 @@
+name: Lauren Peng
+role: Systems development PM, data analytics and AI applications
+switch: 中文
+skip: Skip to content
+new_tab: opens in a new tab
+nav: { home: Home, about: About, projects: Projects, blog: Blog, contact: Contact }
+home:
+  title: I turn manual work into systems people rely on.
+  intro: I'm Lauren, a systems development project manager with a data analyst's habits. I've done this work for AI server R&D at Wiwynn and for grocery operations at Uber Eats.
+  open: Open to new roles
+  cta: Get in touch
+  cta2: See my projects
+  chart_title: The open-issue backlog, before and after
+  chart_text: At Wiwynn I built Power BI dashboards that put the urgent cases in front of managers. The backlog fell from about 300 open issues to under 50.
+  chart_alt: About 300 squares, one for each open issue. Fewer than 50 are highlighted, showing how many stayed open.
+  chart_open: Still open
+  chart_closed: Cleared
+  chart_link: How it worked
+  exp_link: Education and skills
+  work: Selected projects
+  work_link: All projects
+  blog: From the blog
+  blog_link: All posts
+contact_band:
+  title: Hiring for a role like this?
+  text: Tell me about the team and the problem. I'm happy to walk you through any of this work.
+about:
+  title: Hi, I'm Lauren!
+  description: Lauren Peng's background, work experience, education and skills.
+  intro: I most recently worked at Wiwynn as a Senior Engineer in System Development Project Management, managing software development projects for R&D systems. Before that, I was an Operations Specialist at Uber Eats, focused on platform data analysis and operations execution.
+  story:
+    - title: Exploring new possibilities
+      text: To explore different paths, I moved from system operations at a B2C software service platform to internal system development at a B2B hardware manufacturer. Over nearly four years, as my personal goals and organizational needs shifted, I worked across graphic design, data analysis, supplier management, reporting tools, process automation, and software development.
+    - title: Analytical thinking and strong communication
+      text: According to an Insights Discovery assessment, I typically play the observer-coordinator role on a team. At Uber Eats, I analyzed about 30,000 orders every week, broke down the causes of complaints, and recommended improvements, reducing the complaint rate by 20 bps. At Wiwynn, I built Power BI dashboards that helped managers focus on urgent cases, cutting the issue backlog from about 300 to under 50. I also met regularly with overseas teams in English.
+    - title: Project management and team leadership
+      text: I'm experienced across the full project lifecycle, from planning and execution to reporting results. At Wiwynn, I led long-term cross-department projects, including an R&D workflow system now used by all 8 major R&D departments. At Uber Eats, I managed two long-term interns and led a supplier finance process migration that saved the team 90% of its monthly work time.
+    - title: What's next
+      text: These two experiences gave me both a platform-operations view and an internal-systems view. Next, I'd like to bring my software and system development project management experience to other industries and keep growing across different fields.
+  experience: Experience
+  education: Education
+  skills: Skills
+  jobs:
+    - role: Senior Engineer, System Development Project Management
+      org: Wiwynn, Digital System Dept
+      dates: Nov 2024 – Sep 2026
+      text: Wiwynn makes AI servers for customers including Meta, Microsoft and Amazon. I led R&D design-issue and quality projects as software PM and data analyst.
+    - role: Operations Specialist
+      org: Uber Eats, Grocery & Retail
+      dates: Nov 2022 – Jul 2024
+      text: I worked on Uber's own grocery stores, 12 of them in Taiwan. I handled merchandising, order and complaint analysis, and supplier finance, and completed two system migrations.
+  schools:
+    - name: National Yang Ming Chiao Tung University
+      text: Master's, Institute of Technology Management. GPA 4.19/4.3
+      dates: 2020 – 2022
+    - name: National Chengchi University
+      text: B.A., Political Science, minor in Economics. GPA 3.7/4.3
+      dates: 2015 – 2019
+  skill_list: [Power BI, Power Automate, Python, SQL, Excel, Azure DevOps, Claude Code, TOEIC 875]
+projects:
+  title: Projects
+  intro: Systems, analysis and process changes from my time at Wiwynn and Uber Eats, plus research from my student years.
+  description: Projects by Lauren Peng in AI troubleshooting, dashboards, process automation, operations and research.
+  groups:
+    - name: Wiwynn
+      note: AI server maker, 2024 – 2026
+      items:
+        - id: troubleshooting
+          featured: true
+          figure: 2–3+ days
+          label: of back-and-forth saved per logged bug
+          title: AI troubleshooting system
+          text: I integrated the automated bug-ticketing system across factory lines, headquarters R&D and customer sites. I then built a Trouble Shooting Guide on about 5,000 accumulated bugs, used as AI training data. Bugs already in the guide are now resolved at the first line, without going back to headquarters.
+        - id: dashboards
+          featured: true
+          figure: 300 → under 50
+          label: open issues, down more than 80%
+          title: Power BI management dashboards
+          text: I synced data from the external tracking platform with internal data and built custom reports for each department, covering issue trends, debugging efficiency and stage-gate metrics. Managers could focus on the urgent cases first.
+          tools: Power BI
+        - id: rd-process
+          figure: 8 functions
+          label: every major R&D function uses it
+          title: R&D process systems
+          text: Documentation, validation checklists and part-number requests were all done by hand. I replaced them with custom systems. Missed checklists had caused product issues before, and none have recurred since launch.
+        - id: triage
+          figure: 14 days
+          label: shortest deadline, for issues once open 3+ months
+          title: Automated customer issue triage
+          text: Workflows running on a virtual machine combine customer and internal data, sort incoming issues and send reminders. Each issue now gets a deadline based on its impact.
+          tools: Power Automate, Python
+    - name: Uber Eats
+      note: Grocery & Retail, 2022 – 2024
+      items:
+        - id: supplier-finance
+          featured: true
+          figure: 90%
+          label: of the team's monthly time saved
+          title: Supplier finance migration
+          text: I reconciled finances for 100 suppliers each month, about NT$1B in transactions a year, and led the move to a new process. The audit team confirmed it carried no audit risk.
+          tools: Python, Google Sheets
+        - id: complaints
+          link: https://docs.google.com/presentation/d/1NGF5wtJI6J-FFiHUElpOn6JlmNni15Rx-ICNaFS8pAU/edit?usp=sharing
+          link_text: App product pages, before and after
+          figure: 20 bps
+          label: lower complaint rate
+          title: Order quality and complaints
+          text: I processed about 30,000 orders a week, broke down why customers complained, and advised the procurement and store teams on fixes. We won the 2023 Uber Eats Merchant Partner Best Quality Award.
+          tools: SQL, Google Sheets
+        - id: veggie-bag
+          link: https://www.uber.com/tw/zh-tw/newsroom/package/
+          link_text: Uber newsroom article (in Chinese)
+          figure: ~2,000
+          label: reusable bags sold
+          title: Veggie Bag
+          text: A sustainability campaign with PackAge+, which makes reusable delivery bags. I secured promotional pricing and ad orders, and worked with procurement on which produce to promote and how deeply to discount it. Follow-up campaigns came after.
+    - name: Research and competitions
+      note: 2021 – 2022
+      items:
+        - id: thesis
+          link: https://thesis.lib.nycu.edu.tw/handle/20.500.14371/80523
+          link_text: Thesis in the NYCU library
+          figure: 144 results
+          label: weighted to rank 10 policies
+          title: Which COVID-19 policies worked?
+          text: For my master's thesis I used 3 deep-learning models to rank the importance of 10 policies across 4 countries, 4 objectives and 3 time intervals, to find the most and least effective.
+        - id: hydropower
+          link: https://drive.google.com/file/d/1kGRAZEzaKQAzJKZADP9RmzfkxV0mzqMf/view?usp=sharing
+          link_text: Full proposal (PDF, in Chinese)
+          figure: 84 GWh
+          label: projected generation per year
+          title: Small hydropower for Taoyuan
+          text: A proposal to Taoyuan City Government covering stormwater sewers, factory storage with hydrogen backup, and run-of-river units for villages. It won 2nd place in the 2021 GE Excellence Innovation Award.
+blog:
+  title: Blog
+  intro: Notes on what I'm building and learning.
+  description: Lauren Peng's notes on systems, data and AI.
+  other: In Chinese
+  empty: No posts here yet.
+  back: All posts
+  date: "%-d %B %Y"
+contact:
+  title: Get in touch
+  description: Contact Lauren Peng by email or on LinkedIn.
+  intro: Email or LinkedIn both work well, whether it's about a role or one of my projects.
+  copy: Copy address
+  copied: Copied
+  profile: View my profile
+missing: { title: This page doesn't exist, text: The link may be old or mistyped., link: Go to the home page }

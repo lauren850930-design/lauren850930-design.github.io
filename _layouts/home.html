@@ -1,0 +1,30 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- if page.lang == "zh" %}{% assign p = "/zh" %}{% assign other = "en" %}{% else %}{% assign p = "" %}{% assign other = "zh" %}{% endif -%}
+<section class="hero">
+<div class="hero-text">
+<p class="open">{{ t.home.open }}</p>
+<h1>{{ t.home.title }}</h1>
+<p class="lead">{{ t.home.intro }}</p>
+<p class="actions"><a class="btn" href="{{ p | append: '/contact/' | relative_url }}">{{ t.home.cta }}</a> <a class="btn ghost" href="{{ p | append: '/projects/' | relative_url }}">{{ t.home.cta2 }}</a></p>
+</div>
+<img src="{{ '/assets/lauren-peng.jpg' | relative_url }}" width="756" height="911" alt="{{ t.name }}">
+</section>
+<section class="band deep"><div class="row-head"><h2>{{ t.about.experience }}</h2><a href="{{ p | append: '/about/' | relative_url }}">{{ t.home.exp_link }}</a></div>
+{% for j in t.about.jobs %}<article class="line"><p>{{ j.dates }}</p><div><h3>{{ j.role }}</h3><p class="org">{{ j.org }}</p><p>{{ j.text }}</p></div></article>{% endfor %}</section>
+<section class="band">
+<div class="row-head"><h2>{{ t.home.work }}</h2><a href="{{ p | append: '/projects/' | relative_url }}">{{ t.home.work_link }}</a></div>
+<div class="picks">{% for g in t.projects.groups %}{% for i in g.items %}{% if i.featured %}
+<article><p class="figure">{{ i.figure }}</p><p class="label">{{ i.label }}</p><h3><a href="{{ p | append: '/projects/' | relative_url }}#{{ i.id }}">{{ i.title }}</a></h3><p>{{ g.name }}</p></article>{% endif %}{% endfor %}{% endfor %}
+</div></section>
+<section class="band backlog">
+<div><h2>{{ t.home.chart_title }}</h2><p>{{ t.home.chart_text }}</p>
+<p class="key"><span class="k-open">{{ t.home.chart_open }}</span><span>{{ t.home.chart_closed }}</span></p>
+<p><a href="{{ p | append: '/projects/' | relative_url }}#dashboards">{{ t.home.chart_link }}</a></p></div>
+<div class="grid" role="img" aria-label="{{ t.home.chart_alt }}">{% for i in (1..300) %}<i{% if i > 252 %} class="o"{% endif %}></i>{% endfor %}</div>
+</section>
+{% assign mine = site.posts | where: 'lang', page.lang %}{% if mine.size == 0 %}{% assign mine = site.posts %}{% endif %}{% if mine.size > 0 %}
+<section class="band ruled"><div class="row-head"><h2>{{ t.home.blog }}</h2><a href="{{ p | append: '/blog/' | relative_url }}">{{ t.home.blog_link }}</a></div>
+{% include posts.html list=mine max=3 %}</section>{% endif %}
+{% include cta.html %}

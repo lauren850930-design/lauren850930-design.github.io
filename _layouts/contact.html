@@ -1,0 +1,11 @@
+---
+layout: default
+---
+{%- assign t = site.data[page.lang] -%}{%- if page.lang == "zh" %}{% assign p = "/zh" %}{% assign other = "en" %}{% else %}{% assign p = "" %}{% assign other = "zh" %}{% endif -%}
+<section class="band page-head"><h1>{{ t.contact.title }}</h1><p class="lead">{{ t.contact.intro }}</p>
+<div class="ways">
+<div><h2>Email</h2><p class="way"><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+<button type="button" class="btn ghost" id="copy" data-email="{{ site.email }}" data-done="{{ t.contact.copied }}">{{ t.contact.copy }}</button></div>
+<div><h2>LinkedIn</h2><p class="way"><a href="{{ site.linkedin }}" target="_blank" rel="noopener">{{ t.contact.profile }}<span aria-hidden="true"> ↗</span><span class="sr"> ({{ t.new_tab }})</span></a></p></div>
+</div></section>
+<script src="{{ '/assets/contact.js' | relative_url }}"></script>
